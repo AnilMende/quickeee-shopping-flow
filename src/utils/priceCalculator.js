@@ -1,5 +1,30 @@
 
-export function calculateCartTotals(items, appliedCoupon = null) {
+export function calculateCouponDiscount(coupon, subtotal) {
+  if (!coupon || subtotal < coupon.minOrder) {
+    return 0;
+  }
+
+  if (coupon.type === "flat") {
+    return Math.min(coupon.value, subtotal);
+  }
+
+  if (coupon.type === "percentage") {
+    const discount = (subtotal * coupon.value) / 100;
+
+    return Math.min(
+      discount,
+      coupon.maxDiscount ?? Infinity,
+      subtotal
+    );
+  }
+
+  return 0;
+}
+
+export function calculateCartTotals(
+  items,
+  appliedCoupon = null
+) {
   const totalMRP = items.reduce(
     (total, item) => total + item.mrp * item.quantity,
     0
@@ -12,14 +37,17 @@ export function calculateCartTotals(items, appliedCoupon = null) {
 
   const productDiscount = totalMRP - subtotal;
 
-  // Coupon discount will be implemented in Phase 4.
-  const couponDiscount = appliedCoupon?.discountAmount ?? 0;
+  const couponDiscount = calculateCouponDiscount(
+    appliedCoupon,
+    subtotal
+  );
 
-  const deliveryFee = subtotal === 0
-    ? 0
-    : subtotal > 999
+  const deliveryFee =
+    subtotal === 0
       ? 0
-      : 49;
+      : subtotal > 999
+        ? 0
+        : 49;
 
   const payableAmount = Math.max(
     0,

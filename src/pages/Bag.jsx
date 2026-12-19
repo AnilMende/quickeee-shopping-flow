@@ -21,6 +21,10 @@ function Bag() {
 
     const totals = calculateCartTotals(items, appliedCoupon);
 
+    const couponStillEligible =
+        appliedCoupon &&
+        totals.subtotal >= appliedCoupon.minOrder;
+
     if (items.length === 0) {
         return (
             <main className="max-w-[1440px] mx-auto px-5 md:px-10 py-20 text-center min-h-[65vh] flex flex-col items-center justify-center">
@@ -264,22 +268,21 @@ function Bag() {
                             </span>
                         </div>
 
-                        {appliedCoupon ? (
-                            <div className="flex items-center justify-between gap-2">
-                                <div>
-                                    <p className="text-sm font-bold text-green-700">
-                                        {appliedCoupon.code}
-                                    </p>
-                                    <p className="text-xs text-gray-500">
-                                        {appliedCoupon.title}
-                                    </p>
-                                </div>
+                        {appliedCoupon && couponStillEligible ? (
+                            <div>
+                                <p className="text-sm font-semibold text-red-600">
+                                    {appliedCoupon.code} is no longer eligible.
+                                </p>
+
+                                <p className="text-xs text-gray-500 mt-1">
+                                    Your order no longer meets the minimum purchase requirement.
+                                </p>
 
                                 <button
                                     onClick={removeCoupon}
-                                    className="text-xs text-red-600 underline"
+                                    className="text-xs text-red-600 underline mt-2"
                                 >
-                                    Remove
+                                    Remove coupon
                                 </button>
                             </div>
                         ) : (
