@@ -6,8 +6,8 @@ The application provides a complete shopping experience, from browsing products 
 
 ## Live Demo
 
-- **Live Website: https://quickeee-shopping-flow-coral.vercel.app/
-- **GitHub Repository: https://github.com/AnilMende/quickeee-shopping-flow
+- Live Website: https://quickeee-shopping-flow-coral.vercel.app/
+- GitHub Repository: https://github.com/AnilMende/quickeee-shopping-flow
 
 ## Features
 
