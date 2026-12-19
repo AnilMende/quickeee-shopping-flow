@@ -5,6 +5,7 @@ import { CartProvider } from "./context/CartContext.jsx";
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
 import Products from "./pages/Products.jsx";
+import Bag from "./pages/Bag.jsx";
 
 const Placeholder = ({ title }) => {
   return (
@@ -15,7 +16,7 @@ const Placeholder = ({ title }) => {
 }
 
 const App = () => {
-  
+
   return (
     <CartProvider>
       <div className="min-h-screen flex flex-col">
@@ -24,10 +25,7 @@ const App = () => {
         <div className="flex-1">
           <Routes>
             <Route path="/" element={<Products />} />
-            <Route
-              path="/bag"
-              element={<Placeholder title="Shopping Bag" />}
-            />
+            <Route path="/bag" element={<Bag />} />
             <Route
               path="/coupons"
               element={<Placeholder title="Coupons" />}
