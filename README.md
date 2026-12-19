@@ -7,7 +7,6 @@ The application provides a complete shopping experience, from browsing products 
 <img width="1871" height="867" alt="Screenshot 2026-12-20 012444" src="https://github.com/user-attachments/assets/e2b7e483-f1c3-4100-b7c9-15678f88d0b2" />
 
 
-
 ## Live Demo
 
 - Live Website: https://quickeee-shopping-flow-coral.vercel.app/
@@ -121,3 +120,14 @@ npm run preview
 ```
 
 ### Screenshots
+
+<img width="1861" height="861" alt="Screenshot 2026-12-20 012631" src="https://github.com/user-attachments/assets/53f816fe-ed47-4e6b-a444-2beb5f23db38" />
+
+<img width="1867" height="856" alt="Screenshot 2026-12-20 012818" src="https://github.com/user-attachments/assets/80b153b9-4f09-455b-b13b-d610e716d935" />
+
+<img width="1842" height="847" alt="Screenshot 2026-12-20 012918" src="https://github.com/user-attachments/assets/85a07744-9157-46d4-90c5-c4b564622168" />
+
+<img width="1858" height="857" alt="Screenshot 2026-12-20 012955" src="https://github.com/user-attachments/assets/35aa6253-3876-46a5-9218-622ba4f5309c" />
+
+
+
