@@ -32,3 +32,37 @@ a {
   text-decoration: none;
   color: inherit;
 }
+
+
+.success-icon {
+  width: 88px;
+  height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: #16a34a;
+  background: #dcfce7;
+  animation: success-pop 0.5s ease-out both;
+}
+
+@keyframes success-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .success-icon {
+    animation: none;
+  }
+}
+

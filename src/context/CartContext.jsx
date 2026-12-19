@@ -157,9 +157,12 @@ function cartReducer(state, action) {
             };
         }
 
-        case "CLEAR_CART": {
-            return initialState;
-        }
+        case "CLEAR_CART":
+            return {
+                ...state,
+                items: [],
+                appliedCoupon: null,
+            };
 
         default:
             return state;

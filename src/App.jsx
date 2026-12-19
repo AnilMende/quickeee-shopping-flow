@@ -8,6 +8,7 @@ import Products from "./pages/Products.jsx";
 import Bag from "./pages/Bag.jsx";
 import Coupons from "./pages/Coupons.jsx";
 import Checkout from "./pages/Checkout.jsx";
+import Success from "./pages/Success.jsx";
 
 const Placeholder = ({ title }) => {
   return (
@@ -30,10 +31,7 @@ const App = () => {
             <Route path="/bag" element={<Bag />} />
             <Route path="/coupons" element={<Coupons />} />
             <Route path="/checkout" element={<Checkout />} />
-            <Route
-              path="/success"
-              element={<Placeholder title="Payment Success" />}
-            />
+            <Route path="/success" element={<Success />} />
           </Routes>
         </div>
 
