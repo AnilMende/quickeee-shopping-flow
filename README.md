@@ -6,6 +6,65 @@ The application provides a complete shopping experience, from browsing products 
 
 <img width="1871" height="867" alt="Screenshot 2026-12-20 012444" src="https://github.com/user-attachments/assets/e2b7e483-f1c3-4100-b7c9-15678f88d0b2" />
 
+# Quickeee — Design Decisions & Trade-offs
+
+## 1. Design Approach
+
+The primary goal was to build a simple, intuitive shopping experience that allows users to complete the entire purchase journey, from browsing products to order confirmation.
+
+I divided the application into five main screens:
+
+- Product Listing
+- Shopping Bag
+- Coupons
+- Checkout & Payment
+- Order Confirmation
+
+Each screen focuses on a specific stage of the shopping journey, keeping navigation and interactions straightforward.
+
+## 2. Key Technical Decisions
+
+**React and Component-Based Architecture**
+
+React was chosen to build reusable UI components and maintain a structured frontend architecture.
+
+**Centralized Cart State**
+
+React Context API and useReducer were used to manage shopping bag state centrally. This keeps product quantities, applied coupons, and cart totals synchronized across screens.
+
+**Separate Utility Functions**
+
+Price calculations, coupon validation, and payment validation were separated into utility modules. This improves code organization and makes the business logic easier to maintain and test.
+
+**LocalStorage Persistence**
+
+Browser LocalStorage was used to preserve shopping bag data across page refreshes without requiring a backend service.
+
+**Responsive Design**
+
+The interface was designed to provide a consistent shopping experience across desktop and mobile screen sizes.
+
+## 3. Trade-offs
+
+- Mock product and coupon data were used instead of integrating external APIs, allowing the core shopping flow to be completed within the assignment timeline.
+- Payment processing is simulated rather than connected to a real payment gateway.
+- LocalStorage provides basic client-side persistence but does not support cross-device synchronization or user-specific server-side order history.
+- The application focuses on the essential shopping journey rather than implementing additional features such as user accounts, wishlists, and order tracking.
+
+## 4. Future Improvements
+
+With additional development time, I would:
+
+- Build a backend API for product, cart, and order management.
+- Integrate a secure payment gateway.
+- Implement user authentication and persistent order history.
+- Add product search, wishlist, and order tracking.
+- Introduce automated unit and integration tests.
+
+## 5. Conclusion
+
+The project demonstrates a complete frontend shopping flow with centralized state management, reusable components, pricing logic, coupon validation, payment validation, and order confirmation.
+
 
 ## Live Demo
 
