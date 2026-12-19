@@ -7,6 +7,7 @@ import Footer from "./components/Footer.jsx";
 import Products from "./pages/Products.jsx";
 import Bag from "./pages/Bag.jsx";
 import Coupons from "./pages/Coupons.jsx";
+import Checkout from "./pages/Checkout.jsx";
 
 const Placeholder = ({ title }) => {
   return (
@@ -28,10 +29,7 @@ const App = () => {
             <Route path="/" element={<Products />} />
             <Route path="/bag" element={<Bag />} />
             <Route path="/coupons" element={<Coupons />} />
-            <Route
-              path="/checkout"
-              element={<Placeholder title="Checkout" />}
-            />
+            <Route path="/checkout" element={<Checkout />} />
             <Route
               path="/success"
               element={<Placeholder title="Payment Success" />}
