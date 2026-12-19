@@ -4,6 +4,10 @@ A responsive e-commerce shopping application built as part of the Quickeee Softw
 
 The application provides a complete shopping experience, from browsing products and applying coupons to checkout and mock payment confirmation.
 
+<img width="1871" height="867" alt="Screenshot 2026-12-20 012444" src="https://github.com/user-attachments/assets/e2b7e483-f1c3-4100-b7c9-15678f88d0b2" />
+
+
+
 ## Live Demo
 
 - Live Website: https://quickeee-shopping-flow-coral.vercel.app/
@@ -62,7 +66,7 @@ The application provides a complete shopping experience, from browsing products 
 
 ### Prerequisites
 
-Make sure you have the following installed:
+Make sure you have installed:
 
 - Node.js
 - npm
@@ -71,13 +75,13 @@ Make sure you have the following installed:
 ### 1. Clone the repository
 
 ```bash
-git clone https://quickeee-shopping-flow-coral.vercel.app/
+git clone https://github.com/AnilMende/quickeee-shopping-flow.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd soleform
+cd quickeee-shopping-flow
 ```
 
 ### 3. Install dependencies
@@ -94,11 +98,15 @@ npm run dev
 
 Open the local URL displayed in your terminal, usually:
 
-```text
 http://localhost:5173
+
+### 5. Run the linter
+
+```bash
+npm run lint
 ```
 
-### 5. Create a production build
+### 6. Create a production build
 
 ```bash
 npm run build
@@ -106,39 +114,10 @@ npm run build
 
 The production-ready files are generated in the `dist` directory.
 
-## Project Structure
+### 7. Preview the production build locally
 
-```text
-src/
-├── components/
-├── context/
-├── data/
-├── pages/
-│   ├── Products.jsx
-│   ├── Bag.jsx
-│   ├── Coupons.jsx
-│   ├── Checkout.jsx
-│   └── Success.jsx
-├── utils/
-├── App.jsx
-└── main.jsx
+```bash
+npm run preview
 ```
 
-## Implementation Notes
-
-- Product, coupon, address, and payment information are handled using mock data.
-- Cart state is managed centrally to keep product quantities, coupons, and totals synchronized.
-- Price calculations and validation logic are separated into utility modules.
-- Payment processing is simulated on the frontend.
-- The application is deployed for public access.
-
-## Future Improvements
-
-- Integrate a backend for persistent user accounts and orders.
-- Add a real payment gateway in a secure, production-ready environment.
-- Introduce product search and wishlist functionality.
-- Add order history and tracking.
-
-## Acknowledgement
-
-Built as part of the Quickeee Software Development Engineer Intern engineering assignment.
+### Screenshots
